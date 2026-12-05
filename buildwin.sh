@@ -30,6 +30,8 @@ rm -rf ldc2-1.40.0-windows-x64
 
 rm -rf build
 
+echo "Be sure you have xwin in the same Folder as Crossport and name it '.xwin'"
+
 read -p "What Platform are you on Supported: Windows and Linux " platform
 
 
@@ -64,9 +66,9 @@ else
         -c clang \
         -d ldc2 \
         --cpp clang++ \
-        --dla "-L=/LIBPATH:/home/$USER/.xwin/sdk/lib/um/x86_64" \
-        --dla "-L=/LIBPATH:/home/$USER/.xwin/sdk/lib/ucrt/x86_64" \
-        --dla "-L=/LIBPATH:/home/$USER/.xwin/crt/lib/x86_64" \
+        --dla "-L=/LIBPATH:$(pwd)/.xwin/sdk/lib/um/x86_64" \
+        --dla "-L=/LIBPATH:$(pwd)/.xwin/sdk/lib/ucrt/x86_64" \
+        --dla "-L=/LIBPATH:$(pwd)$USER/.xwin/crt/lib/x86_64" \
         --dla "-L=/LIBPATH:$(pwd)/ldc-lib" \
         -s llvm-strip \
         --ar llvm-ar \          

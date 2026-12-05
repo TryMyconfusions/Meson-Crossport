@@ -327,11 +327,11 @@ void main(string[] args)
 
 		if (!cs_compiler.canFind("[")) 
 		{ 
-			add_obj("cs = '" ~ rust_compiler ~ "'");
+			add_obj("cs = '" ~ cs_compiler ~ "'");
 		} 
 		else 
 		{
-			add_obj("cs = " ~ rust_compiler);
+			add_obj("cs = " ~ cs_compiler);
 		} 
 			printv("added C# Compiler: " ~ cs_compiler); 
 			passedflag();
