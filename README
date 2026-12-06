@@ -9,13 +9,20 @@ I had Problems with exporting MingW, so i used Xwin. Make sure to put your xwin 
 
 /home/YOURUSER/.xwin <-- This should be your xwin folder
 
+If You are on Windows Make sure XWin is in the same Folder as Crossport
+
 if you are gonna build crossport in X86, i wanna let you know its untested.
 
 And Make sure when you are Building Crossport, atleast have LDC Compiler installed in your system.
 
 BUT, if you are not willing to build crossport make sure to just use the precompiled releases.
 
-dependencies: LDC Compiler version 1.4.0 , clang ,clang++,
+Note: The Precompiled Releases are all X64 architecture, If you are in X86 i suggest Building Crossport.
+
+dependencies: LDC Compiler version 1.4.0 , clang ,clang++, LLVM, Xwin
+
+
+
 
 if crossport executable isnt there to build it
 you need to get a release of crossport put it in the source folder then build!
