@@ -1,6 +1,6 @@
-Crossport
+# Crossport
 
-a Simple, Lightweight Tool for Generating Crossfiles.
+# a Simple, Lightweight Tool for Generating Crossfiles.
 
 
 Hey There, if you are ever gonna build windows in linux make sure to use xwin not mingw
